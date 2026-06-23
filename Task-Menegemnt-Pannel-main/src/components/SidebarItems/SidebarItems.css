@@ -1,0 +1,86 @@
+*::-webkit-scrollbar {
+  scroll-behavior: smooth;
+}
+.sidebarItems {
+  margin: 5px 0;
+  list-style: none;
+  width: 100%;
+}
+
+.sidebar-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 10px;
+}
+.list-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.custom-link {
+  text-decoration: none;
+  color: white;
+}
+
+.sub_list {
+  display: block; /* Change from flex to block for vertical alignment */
+
+  margin-left: 40px;
+  margin-right: 40px;
+  padding: 1px;
+  /* width: 100%; */
+}
+.sub_list li {
+  padding: 5px;
+  margin: 2px;
+  /* border: 1px solid grey; Added border for better visibility */
+  border-radius: 4px;
+  background-color: #333333; /* Light backgroucontrast */
+  color: white;
+  list-style: none;
+  cursor: pointer; /* Indicate interactable items */
+}
+
+.sub_list li:hover {
+  background-color: #3341a5; /* Highlight item on hover */
+}
+
+/* Tablet styles (min-width: 768px and max-width: 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sidebar-list {
+    padding: 3px 8px;
+  }
+  .list-icon {
+    gap: 8px;
+  }
+  .sub_list {
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+  .sub_list li {
+    padding: 5px;
+    margin: 2px;
+  }
+}
+
+/* Mobile styles (max-width: 767px) */
+@media (max-width: 767px) {
+  .sidebar-list {
+    flex-direction: column;
+    padding: 3px 5px;
+  }
+  .list-icon {
+    gap: 5px;
+  }
+  .sub_list {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .sub_list li {
+    padding: 4px;
+    margin: 1px;
+    font-size: 0.9rem;
+  }
+}

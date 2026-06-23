@@ -1,0 +1,129 @@
+.progress_count {
+  display: flex;
+  width: 500px;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid black;
+  padding: 10px 40px;
+  flex: 1;
+  font-weight: 400;
+  border-radius: 10px;
+}
+.content_count {
+  display: flex;
+  gap: 20px;
+}
+.count_task {
+  padding: 1px 5px;
+  border: 2px solid black;
+  border-radius: 2px;
+}
+.card_container {
+  display: flex;
+  height: 259px;
+  /* width: 300px; */
+  overflow: hidden;
+  flex: 1;
+  flex-direction: column;
+  border: 1px solid white;
+  padding: 20px;
+  border-radius: 10px;
+  gap: 10px;
+  color: white;
+  background-color: #1f1f1f;
+  margin-bottom: 10px;
+}
+.card_logo {
+  display: flex;
+  justify-content: space-between;
+}
+.overview_logo {
+  display: flex;
+  border: 1px solid white;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  padding: 3px;
+  gap: 5px;
+}
+.priorty-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.comment_logo_container {
+  display: flex;
+  gap: 10px;
+}
+.priority_div {
+  /* border: 1px solid white; */
+  /* color: #c50707; */
+  /* background-color: #e89c9c; */
+  font-size: 14px;
+  padding: 0px 5px;
+  border-radius: 5px;
+}
+.scroller {
+  overflow: scroll;
+}
+
+.task-overview-container {
+  display: flex;
+  justify-content: space-around;
+  /* padding: 20px; */
+  margin: 0px 50px;
+  gap: 40px;
+}
+
+.task-column {
+  width: 30%;
+  /* background: #f9f9f9; */
+  /* padding: 15px; */
+  height: 65vh;
+
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: scroll;
+}
+.task-column::-webkit-scrollbar {
+  width: 0px;
+}
+
+.task-heading {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.in-process {
+  color: orange;
+}
+
+.completed {
+  color: green;
+}
+
+.incomplete {
+  color: red;
+}
+
+.high_priority {
+  color: red;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.medium_priority {
+  color: yellow;
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.low_priority {
+  color: green;
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+}

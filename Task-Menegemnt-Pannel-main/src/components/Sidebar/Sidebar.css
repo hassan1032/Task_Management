@@ -1,0 +1,28 @@
+.sidebar {
+  height: 100vh;
+  background-color: #1f1f1f;
+  text-align: start;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  overflow-y: auto;
+}
+.sidebar-logo {
+  display: flex;
+  margin: 20px;
+  gap: 3px;
+}
+.notification_link {
+  display: flex;
+  gap: 10px;
+  padding: 10px 10px;
+}
+.notification_link:hover {
+  background-color: #3341a5;
+}
+
+.bell_count {
+  /* font-size: small; */
+  display: flex;
+  justify-content: center;
+}

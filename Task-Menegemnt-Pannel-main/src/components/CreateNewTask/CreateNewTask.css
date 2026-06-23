@@ -1,0 +1,210 @@
+.createNewTask_container {
+  color: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center; /* Optional background color */
+  padding: 10px; /* Add some padding for spacing */
+  box-sizing: border-box;
+  margin: 10px;
+}
+
+.createNewTask_heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.createNewTask_buttons button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.createNewTask_buttons button:hover {
+  background-color: #2980b9;
+}
+
+/* .Schedule_Task_div {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px 0;
+} */
+.createNewTask_form .Schedule_Task_div {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  /* Space between Task Detail and Schedule */
+  align-items: center;
+  width: 100%; /* Make it span the full container width */
+  padding: 10px; /* Add padding for better spacing inside */
+  border-radius: 5px; /* Optional: Rounded corners */
+  color: white; /* Text color */
+  font-weight: 600; /* Make the text bold */
+}
+
+.createNewTask_form {
+  width: 100%;
+  max-width: 950px; /* Restrict width for better readability */
+  height: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Consistent spacing between form groups */
+  border: 1px solid grey;
+  padding: 10px 10px;
+  border-radius: 10px;
+  background-color: #1f1f1f;
+}
+
+.createNewTask_form > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px; /* Space between label and input */
+}
+
+.createNewTask_form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ecf0f1; /* Slightly lighter color for labels */
+  display: flex;
+  align-items: start;
+
+  gap: 5px; /* Space between icon and text */
+}
+
+.createNewTask_form input,
+.createNewTask_form textarea,
+.createNewTask_form select {
+  width: 80%;
+  padding: 8px;
+  border: 1px solid #343b4f;
+  border-radius: 5px;
+  background-color: #1f1f1f; /* Darker background for input */
+  color: white;
+  font-size: 14px;
+}
+
+.createNewTask_form .btn_createTasksComp {
+  background-color: #3341a5;
+  color: white;
+  border: none;
+  padding: 10px 60px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 350px;
+}
+
+.btn_createTasksComp:hover {
+  background-color: #3341e9;
+}
+
+/* createNewTaskSchedule Component css */
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1); /* Inverts the color, making it white */
+  cursor: pointer; /* Optional: Changes the cursor to pointer */
+}
+
+.one_two_icon {
+  color: white;
+  background-color: #3341e9;
+  border: 1px solid grey;
+  border-radius: 50%;
+  padding: 1px 4px;
+  font-size: 12px;
+}
+.freq_btn {
+  display: flex;
+  width: 80%;
+  padding: 10px;
+  /* border: 1px solid #bdc3c7; */
+  border-radius: 5px;
+  background-color: #1f1f1f; /* Darker background for input */
+  color: white;
+  font-size: 14px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.freq_btn div {
+  display: flex;
+  gap: 5px;
+}
+.freq_btn div label {
+  font-weight: 500;
+}
+.freq_btn button {
+  margin-left: 0px;
+  padding: 6px 15px;
+  background-color: #4e4b4b;
+}
+.selected_input_file {
+  position: relative;
+}
+.createNewTaskSchedule_selectedfiles {
+  position: absolute;
+  left: 283px;
+  margin: 5px;
+  display: flex;
+}
+
+.createNewTaskSchedule_selectedfiles ul {
+  list-style: none;
+
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px;
+  gap: 5px;
+  border-radius: 5px;
+}
+.createNewTaskSchedule_selectedfiles ul li {
+  background-color: #6a6969;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+/* custom date picker */
+.date_picker {
+  width: 80%;
+}
+
+/* pop up css */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.popup-content {
+  padding-top: 10px;
+  border-radius: 10px;
+  width: 800px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.popup-content h3 {
+  margin: 10px;
+}
+.cancel_popup_div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

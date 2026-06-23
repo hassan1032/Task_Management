@@ -1,0 +1,352 @@
+.view_task_container {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+  padding: 5px;
+  gap: 0.8rem;
+}
+.view_all_task {
+  height: 76vh;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #343b4f;
+  /* padding-bottom: 10px; */
+  border-radius: 10px;
+  overflow: hidden;
+}
+.view_task_heading {
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.all_task_table {
+  display: flex;
+  flex-direction: column;
+}
+
+.task_table_heading {
+  display: grid;
+  grid-template-columns: 450px 240px 150px 150px 100px;
+  padding: 15px 40px;
+}
+.task_rows {
+  display: grid;
+  grid-template-columns: 450px 190px 200px 180px 100px;
+  /* display: flex;
+  justify-content: space-between; */
+  align-items: center;
+  /* margin-top: 10px; */
+  /* margin-bottom: 10px; */
+  /* margin-left: 2px; */
+  /* margin-right: 2px; */
+  padding: 10px 40px;
+  /* border: 1px solid #3341A5; */
+  box-shadow: inset 0 0 0 0.25px #3341a5;
+  position: relative;
+}
+/* Alternate row colors */
+.task_rows:nth-child(odd) {
+  background-color: black;
+}
+
+.task_rows:nth-child(even) {
+  background-color: #1f1f1f;
+  color: white; /* Adjust text color for better visibility */
+}
+
+/* for inComplete task Component   */
+.transparent-red-overlay {
+  position: relative;
+}
+.transparent-red-overlay::before {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: hsla(0, 100%, 50%, 0.3); /* Red color with 30% opacity */
+  z-index: 1;
+}
+
+/* for Completed task component overplay color */
+.green-overlay {
+  position: relative;
+}
+.green-overlay::before {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #014810; /* Red color with
+  30% opacity */
+  opacity: 0.5;
+  z-index: 1;
+}
+.yellow-overlay {
+  position: relative;
+}
+.yellow-overlay::before {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #5c3b00; /* Red color with
+  30% opacity */
+  opacity: 0.5;
+  z-index: 1;
+}
+
+/* *********************************************************************************************************************************8** */
+
+.task_comment_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.profile-icons {
+  display: flex;
+  align-items: center;
+}
+
+.profile-img {
+  width: 25px; /* Adjust size as needed */
+  height: 25px;
+  border-radius: 50%; /* Make the image circular */
+  border: 1px solid grey; /* Add a border for separation */
+  margin-left: -10px; /* Overlap the images */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for depth */
+}
+
+.profile-icons img:first-child {
+  margin-left: 0; /* Remove margin for the first image */
+}
+.edit_delete_div {
+  display: flex;
+  gap: 15px;
+}
+.group_profile_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.comment_icon_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.comment_icon_div p {
+  padding: 5px;
+}
+.row_per_page_div {
+  display: flex;
+  gap: 10px;
+}
+.back_forward_icons {
+  text-align: center;
+  align-items: center;
+  margin: 3px;
+  padding: 3px;
+  width: 20px;
+  height: 20px;
+  color: white;
+  border: 1px solid grey;
+  border-radius: 3px;
+  background-color: #343b4f;
+}
+.change_page_div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+}
+.row_per_page_div :last-child {
+  padding: 0px 3px;
+  border: 1px solid #eae4e4;
+  border-radius: 3px;
+  background-color: #343b4f;
+}
+.table_heading_items_div {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 5px;
+}
+
+.line_hover {
+  position: absolute;
+  height: 4px;
+  background-color: white;
+  left: 0;
+  top: 37px;
+  right: 0;
+  transition: width 0.3s ease-in-out;
+}
+
+.page_navigator {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 30px;
+  border-radius: 10px;
+}
+
+/* try */
+
+/* .task_status_nav {
+  /* display: flex; */
+/* justify-content: start; */
+/* align-items: center; */
+/* gap: 50px; */
+/* padding: 20px; */
+/* Added to make relative positioning possible */
+.task_status_nav > div {
+  position: relative; /* Ensure div aligns with list items */
+}
+
+.task_status_nav > div:hover .line_hover {
+  display: block; /* Show line on hover */
+}
+
+.task_status_nav {
+  display: flex;
+  gap: 20px;
+  padding: 0px 20px;
+  list-style: none;
+}
+
+.task_status_item {
+  position: relative;
+  cursor: pointer;
+  text-align: center;
+}
+
+.task_status_item li {
+  padding: 10px;
+}
+
+.line_hover {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease-in-out;
+}
+
+.task_status_item.active .line_hover {
+  width: 100%;
+}
+
+.task_status_item:hover .line_hover {
+  width: 100%;
+}
+
+.high_priority {
+  color: red;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.medium_priority {
+  color: yellow;
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.low_priority {
+  color: green;
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Pending Icon */
+.pending_div {
+  display: flex;
+  width: 90px;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #dcf402;
+  color: #dcf402;
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+
+.pending_status {
+  background-color: #aeb9e1;
+  color: white;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.in_progress_status {
+  background-color: #dcf40233;
+  color: yellow;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.completed_status {
+  background-color: #13f38a;
+  color: green;
+  border: 1px solid;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.scrollable-task-table {
+  overflow-y: scroll;
+}
+.scrollable-task-table::-webkit-scrollbar {
+  width: 0px;
+}
+
+/* delete icon  */
+
+.DeleteTasks_icon {
+  cursor: pointer;
+  z-index: 10;
+}
+.DeleteTasks_icon:hover {
+  color: red;
+}
+.TaskDetails_view {
+  z-index: 10;
+}
+.TaskDetails_view:hover {
+  cursor: pointer;
+  color: #3341a5;
+}
+
+.disabled_button_pagination {
+  background-color: grey;
+  text-align: center;
+  align-items: center;
+  margin: 3px;
+  padding: 3px;
+  width: 20px;
+  height: 20px;
+  color: white;
+  border: 1px solid rgb(103, 101, 101);
+  border-radius: 3px;
+}
